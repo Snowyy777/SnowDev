@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#030811">
+  <meta name="description" content="A SnowDev desenvolve sites sob medida. Explore cinco demonstrações interativas de lojas, catálogos, cardápios e agendamentos.">
+  <title>SnowDev — Desenvolvimento de sites personalizados</title>
+  <link rel="icon" href="assets/logo.webp">
+  <link rel="preload" as="font" type="font/woff2" href="assets/manrope.woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="inicio">
+  <a href="#conteudo" class="skip">Ir para o conteúdo</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m6 7-5 5 5 5M18 7l5 5-5 5M15 3 9 21"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16q-1 0-1-2V5q0-2 2-2h9q2 0 2 1"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#inicio"><img src="assets/logo.webp" width="36" height="34" alt="">SnowDev</a>
+      <nav aria-label="Principal" id="menu">
+        <a href="#inicio" aria-current="location">Início</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#recursos">Funcionalidades</a>
+        <a href="#processo">Processo</a>
+      </nav>
+      <a class="btn outline" href="#contato">Fale conosco <svg aria-hidden="true"><use href="#out"/></svg></a>
+      <button class="toggle" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="sky" aria-hidden="true">
+        <img src="assets/cume.webp" fetchpriority="high" alt="">
+        <div class="stars"></div>
+      </div>
+      <div class="wrap">
+        <p class="eyebrow"><svg aria-hidden="true"><use href="#code"/></svg>Desenvolvimento web</p>
+        <h1 id="titulo">Sites sob medida<br><span>para a sua marca.</span></h1>
+        <p class="intro">A SnowDev cria sites personalizados, da identidade visual às funções que facilitam o dia a dia do seu negócio.</p>
+        <div class="actions">
+          <a class="btn primary" href="#portfolio">Ver portfólio <svg class="down" aria-hidden="true"><use href="#next"/></svg></a>
+          <a class="btn glass" href="#processo">Como funciona</a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap block" id="portfolio" aria-labelledby="projetos">
+      <div class="row">
+        <div><p class="label">Portfólio</p><h2 id="projetos">Projetos demonstrativos<span>.</span></h2></div>
+        <div class="arrows">
+          <button class="round" id="prev" aria-label="Projetos anteriores" aria-controls="cards"><svg class="back" aria-hidden="true"><use href="#next"/></svg></button>
+          <button class="round" id="forward" aria-label="Próximos projetos" aria-controls="cards"><svg aria-hidden="true"><use href="#next"/></svg></button>
+        </div>
+      </div>
+      <div class="cards" id="cards"></div>
+      <noscript>Ative o JavaScript para explorar os cinco projetos.</noscript>
+      <p class="note">Todas as marcas são fictícias. Os sites simulam pedidos e agendamentos para você testar cada experiência.</p>
+    </section>
+    <section id="recursos" class="stripe">
+      <div class="wrap block split">
+        <div>
+          <p class="label">Personalização</p>
+          <h2>Você escolhe como<br>seu site funciona<span>.</span></h2>
+          <p class="copy">O nome, as cores, a tipografia e a disposição de cada elemento partem da sua marca. As funções acompanham o que seus visitantes precisam fazer.</p>
+          <a href="#contato" class="link">Conversar sobre meu site <svg aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <div class="features">
+          <details open>
+            <summary>Catálogos e cardápios</summary>
+            <p>Organize itens por categoria, destaque novidades e ajude as pessoas a encontrar produtos com pesquisa e filtros.</p>
+          </details>
+          <details>
+            <summary>Lojas e carrinhos</summary>
+            <p>Mostre cada variação de cor ou tamanho. Os visitantes podem salvar favoritos, ajustar quantidades e conferir o total antes de concluir o pedido.</p>
+          </details>
+          <details>
+            <summary>Agendamentos</summary>
+            <p>Apresente serviços, preços e duração. Combine a escolha de profissional com um calendário de dias e horários disponíveis.</p>
+          </details>
+          <details>
+            <summary>Encomendas personalizadas</summary>
+            <p>Permita escolher o acabamento de um presente, escrever um cartão ou indicar um dia para a entrega.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="wrap block" id="processo">
+      <p class="label">Processo</p>
+      <h2>Da ideia ao site no ar<span>.</span></h2>
+      <ol class="steps">
+        <li><h3>Conversa</h3><p>Conhecemos sua marca, seu público e o que o site precisa resolver.</p></li>
+        <li><h3>Design</h3><p>Definimos juntos a identidade visual, as páginas e a navegação.</p></li>
+        <li><h3>Desenvolvimento</h3><p>Construímos cada função e testamos os fluxos em telas de vários tamanhos.</p></li>
+        <li><h3>Publicação</h3><p>Você revisa o projeto e aprova os últimos ajustes antes de colocarmos o site no ar.</p></li>
+      </ol>
+    </section>
+    <section id="contato" class="stripe">
+      <div class="wrap block split">
+        <div><p class="label">Contato comercial</p><h2>Vamos falar sobre<br>seu projeto<span>?</span></h2>
+        <p class="copy">Conte um pouco sobre a sua marca e quais funções você imagina para o site. O responsável pela SnowDev gerencia o atendimento comercial.</p></div>
+        <div class="contact-box">
+          <a href="mailto:guilhermefreitasdr3@gmail.com?subject=Projeto%20de%20site%20personalizado" class="btn primary">Escrever e-mail <svg aria-hidden="true"><use href="#out"/></svg></a>
+          <button id="email" aria-label="Copiar e-mail guilhermefreitasdr3@gmail.com"><span>guilhermefreitasdr3@gmail.com</span><svg aria-hidden="true"><use href="#copy"/></svg></button>
+          <small role="status" id="feedback"></small>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap bar"><a href="#inicio" class="brand"><img width="30" height="28" src="assets/logo.webp" alt="">SnowDev</a><a class="link" href="#inicio">Voltar ao topo <svg class="up" aria-hidden="true"><use href="#next"/></svg></a></footer>
+  <template id="project">
+    <article>
+      <button class="capture" aria-haspopup="dialog">
+        <img loading="lazy" width="1280" height="840" alt="">
+        <svg aria-hidden="true"><use href="#expand"/></svg>
+      </button>
+      <div class="description">
+        <div class="meta"><span></span><span>Demo</span></div>
+        <h3></h3><p></p><ul></ul>
+        <a class="link" target="_blank" rel="noopener">Abrir demonstração <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+    </article>
+  </template>
+  <dialog aria-labelledby="preview-title">
+    <div class="row">
+      <h3 id="preview-title"></h3>
+      <button class="round" autofocus aria-label="Fechar visualização"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div class="modes">
+      <button aria-pressed="true">Computador</button>
+      <button aria-pressed="false">Celular</button>
+    </div>
+    <div class="screen"><img alt=""></div>
+    <a class="link" target="_blank" rel="noopener">Abrir demonstração <svg aria-hidden="true"><use href="#out"/></svg></a>
+  </dialog>
+</body>
+</html>
