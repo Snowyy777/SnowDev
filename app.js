@@ -46,8 +46,9 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let selected;
 
 function demoUrl(id) {
-  if (id === 'SnowMenu') return 'https://snowyy777.github.io/SnowMenu/';
-  return '../' + id + '/';
+  const local = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+  if (local && id !== 'SnowMenu') return '../' + id + '/';
+  return 'https://snowyy777.github.io/' + id + '/';
 }
 
 function setScreen(mobile) {

@@ -2,6 +2,16 @@
 
 Site institucional em português, feito com HTML, CSS e JavaScript. A página apresenta o desenvolvimento de sites sob medida, cinco marcas fictícias, recursos personalizáveis, etapas do projeto e contato comercial gerenciado pelo responsável. Nenhum exemplo é apresentado como trabalho para cliente real.
 
+## Acessar o portfólio
+
+[SnowDev](https://snowyy777.github.io/SnowDev/) reúne cinco demonstrações navegáveis.
+
+- [Burger House](https://snowyy777.github.io/SnowMenu/) · Cardápio
+- [Royal Barber](https://snowyy777.github.io/SnowBarber/) · Barbearia
+- [Urban Wear](https://snowyy777.github.io/SnowShop/) · Loja de roupas
+- [Flora Jardim](https://snowyy777.github.io/SnowFlora/) · Floricultura
+- [Happy Paws](https://snowyy777.github.io/SnowPet/) · Pet shop
+
 ## Execução
 
 Na pasta que contém os cinco repositórios, execute `python3 -m http.server 8765 --bind 127.0.0.1` e abra [a página local](http://127.0.0.1:8765/SnowDev/). Não há compilação, bibliotecas de interface ou carregamento remoto de fontes. A página institucional funciona sozinha. Para abrir as demonstrações locais, mantenha os respectivos diretórios ao lado de SnowDev. SnowMenu abre sua publicação já existente.
